@@ -14,5 +14,10 @@
         "map": "cpp",
         "tuple": "cpp",
         "random": "cpp"
-    }
+    },
+    "python-envs.workspaceSearchPaths": [
+        ".venv",
+        "*/.venv",
+        "/home/mal/anaconda3/envs/"
+    ]
 }
