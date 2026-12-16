@@ -7,7 +7,7 @@ import numpy as np
 class Card:
 
     ParseTextEnabled=True
-    CardVersion_dontChangeAtRuntime=17
+    CardVersion_dontChangeAtRuntime=18
 
 
     def RemoveReminders(self,text):

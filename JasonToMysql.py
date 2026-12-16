@@ -88,6 +88,6 @@ def setJson2MySQL(json_obj,dbName):
 
 if __name__ == '__main__':
     data_url = 'https://mtgjson.com/api/v5/AllPrintings.json'
-    file = '/media/VMShare/AllPrintings20220823.json'
+    file = '/media/VMShare/AllPrintings20260220.json'
     dbName = 'MTG_FULL4'
     setupDB(data_url,file,dbName)
